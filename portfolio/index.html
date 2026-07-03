@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tableau Developer Portfolio showcasing interactive data visualizations and dashboards.">
+    <title>Tableau Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <!-- Premium Custom Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <nav>
+        <div class="logo">TD<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#about" class="hover-target">About</a></li>
+            <li><a href="#portfolio" class="hover-target">Work</a></li>
+            <li><a href="#skills" class="hover-target">Skills</a></li>
+            <li><a href="#contact" class="hover-target">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content reveal">
+            <h1>Hi, I'm <span class="highlight">John Doe</span></h1>
+            <h2>Data Artist & Tableau Developer</h2>
+            <p>Transforming complex datasets into intuitive, beautiful, and actionable visual stories.</p>
+            <div class="cta-buttons">
+                <a href="#portfolio" class="btn primary hover-target">View My Work</a>
+                <a href="#contact" class="btn secondary hover-target">Let's Connect</a>
+            </div>
+        </div>
+        
+        <!-- Ambient Background Effect -->
+        <div class="hero-background">
+            <div class="gradient-sphere"></div>
+            <div class="gradient-sphere secondary"></div>
+            <div class="gradient-sphere tertiary"></div>
+        </div>
+    </header>
+
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2 class="section-title">About Me.</h2>
+            <div class="about-content">
+                <p>I am a passionate data visualization expert specializing in Tableau. With an eye for design and a mind for analytics, I bridge the gap between raw data and human understanding.</p>
+                <p>My mission is to empower decision-makers through interactive dashboards that don't just show numbers, but tell compelling stories and drive real business outcomes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio reveal">
+        <div class="container">
+            <h2 class="section-title">Featured Work.</h2>
+            <div class="portfolio-grid">
+                <!-- Dashboard 1 -->
+                <div class="card hover-target">
+                    <div class="card-image placeholder-1"></div>
+                    <div class="card-content">
+                        <h3>Sales Performance Hub</h3>
+                        <p>An executive dashboard tracking global sales metrics with drill-down capabilities.</p>
+                        <a href="#" class="view-link">View Dashboard <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </div>
+                <!-- Dashboard 2 -->
+                <div class="card hover-target">
+                    <div class="card-image placeholder-2"></div>
+                    <div class="card-content">
+                        <h3>Customer Churn Analysis</h3>
+                        <p>Predictive analytics visualized to identify at-risk accounts before they churn.</p>
+                        <a href="#" class="view-link">View Dashboard <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </div>
+                <!-- Dashboard 3 -->
+                <div class="card hover-target">
+                    <div class="card-image placeholder-3"></div>
+                    <div class="card-content">
+                        <h3>Marketing ROI Tracker</h3>
+                        <p>Comprehensive view of marketing spend vs acquisition cost across multiple channels.</p>
+                        <a href="#" class="view-link">View Dashboard <ion-icon name="arrow-forward-outline"></ion-icon></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills reveal">
+        <div class="container">
+            <h2 class="section-title">Skills & Tools.</h2>
+            <div class="skills-wrapper">
+                <div class="skill-tag hover-target">Tableau Desktop</div>
+                <div class="skill-tag hover-target">Tableau Server/Cloud</div>
+                <div class="skill-tag hover-target">SQL</div>
+                <div class="skill-tag hover-target">Python</div>
+                <div class="skill-tag hover-target">Data Modeling</div>
+                <div class="skill-tag hover-target">UI/UX Design</div>
+                <div class="skill-tag hover-target">Power BI</div>
+                <div class="skill-tag hover-target">Excel</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <h2 class="section-title">Let's build something together.</h2>
+            <p>Available for freelance opportunities and full-time roles.</p>
+            <a href="mailto:hello@example.com" class="btn primary hover-target">Say Hello <ion-icon name="mail-outline" style="vertical-align: middle; margin-left: 5px;"></ion-icon></a>
+            
+            <div class="social-links">
+                <a href="#" class="social-icon hover-target"><ion-icon name="logo-linkedin"></ion-icon></a>
+                <a href="#" class="social-icon hover-target"><ion-icon name="logo-github"></ion-icon></a>
+                <a href="#" class="social-icon hover-target"><ion-icon name="earth-outline"></ion-icon></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Tableau Developer. Engineered with passion.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
